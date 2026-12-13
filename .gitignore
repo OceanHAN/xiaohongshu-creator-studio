@@ -1,0 +1,17 @@
+# Dependencies & Build
+node_modules/
+dist/
+
+# Local Runtime Data & Secrets (NEVER commit)
+data/
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+
+# Tooling & OS
+.taste-skill/
+.DS_Store
+*.log
